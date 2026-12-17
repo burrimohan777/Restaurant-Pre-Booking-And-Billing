@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - Spice Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <a class="logo" href="index.html">Spice Garden Restaurant</a>
+    <div class="links">
+      <a href="menu.html">Menu</a>
+      <a href="booking.html">Book Table</a>
+      <a href="details.html">My Details</a>
+      <a href="billing.html">Bill</a>
+      <a href="index.html">Logout</a>
+    </div>
+  </div>
+  <div class="container small">
+    <h1>Book Your Table</h1>
+    <p class="subtitle">Choose date, time and number of guests</p>
+    <form>
+      <label for="date">Date</label>
+      <input type="date" id="date">
+      <label for="time">Time</label>
+      <select id="time">
+        <option>7:00 PM</option>
+        <option>7:30 PM</option>
+        <option>8:00 PM</option>
+        <option>8:30 PM</option>
+        <option>9:00 PM</option>
+      </select>
+      <label for="guests">Number of Guests</label>
+      <select id="guests">
+        <option>2</option>
+        <option>4</option>
+        <option>6</option>
+        <option>8</option>
+      </select>
+      <a class="btn full" href="details.html">Confirm Booking</a>
+    </form>
+  </div>
+  <footer>&copy; 2026 Spice Garden Restaurant | Hyderabad</footer>
+</body>
+</html>
